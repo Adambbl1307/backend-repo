@@ -1,5 +1,5 @@
 pipeline {
-  agent { label 'docker' }
+  agent any
   options { disableConcurrentBuilds() }
   environment { SERVICE = 'backend' }
   stages {
@@ -29,3 +29,4 @@ pipeline {
     }
   }
 }
+
